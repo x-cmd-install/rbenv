@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,753 · **Forks**: 1,420 · **Open issues**: 1,066 · **Contributors**: 117
+- **Stars**: 16,753 · **Forks**: 1,419 · **Open issues**: 1,067 · **Contributors**: 117
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 218 · **Open PRs**: 11 · **Closed issues**: 1056 · **Open issues**: 10 · **Commits**: 855
+- **Releases**: 14 · **Merged PRs**: 218 · **Open PRs**: 11 · **Closed issues**: 1056 · **Open issues**: 11 · **Commits**: 855
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 3 | 0 | 1 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 5 | 1 | 1 | 0 |
-| last180d | 2026-06-03 | 0 | 2 | 6 | 1 | 1 | 0 |
-| 360d | 2025-12-05 | 0 | 3 | 7 | 2 | 2 | 0 |
-| last720d | 2024-12-10 | 2 | 13 | 8 | 13 | 4 | 34 |
+| 30d | 2026-11-01 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 3 | 0 | 2 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 5 | 1 | 2 | 0 |
+| last180d | 2026-06-04 | 0 | 2 | 6 | 1 | 2 | 3 |
+| 360d | 2025-12-06 | 0 | 3 | 7 | 2 | 3 | 5 |
+| last720d | 2024-12-11 | 2 | 13 | 8 | 13 | 5 | 33 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rbenv lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:35:44Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:32:35Z._
