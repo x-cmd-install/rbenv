@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.3.2"
   latestRelease: "v1.3.2"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T21:28:20Z
+  collectedAt: 2026-12-04T02:42:07Z
 timeline:
   created: 2011-08-01
   lastCommit: 2026-07-13
@@ -20,7 +20,7 @@ popularity:
   fork: 1421
   release: 14
   contributor: 117
-  pullRequest: 444
+  pullRequest: 446
   issue: 1067
 language:
   Shell: 85163
@@ -30,63 +30,63 @@ language:
 totalBytes: 87073
 recent:
   last30d:
-    since: 2026-11-02
-    release: 0
-    mergedPR: 0
-    openPR: 1
-    closedIssue: 0
-    openIssue: 1
-    commit: 0
-  last60d:
-    since: 2026-10-03
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 3
     closedIssue: 0
-    openIssue: 2
+    openIssue: 1
     commit: 0
-  last90d:
-    since: 2026-09-03
+  last60d:
+    since: 2026-10-05
     release: 0
     mergedPR: 0
     openPR: 5
+    closedIssue: 0
+    openIssue: 2
+    commit: 0
+  last90d:
+    since: 2026-09-05
+    release: 0
+    mergedPR: 0
+    openPR: 7
     closedIssue: 1
     openIssue: 2
     commit: 0
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 0
     mergedPR: 2
-    openPR: 6
+    openPR: 8
     closedIssue: 1
     openIssue: 2
     commit: 3
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 0
     mergedPR: 3
-    openPR: 7
+    openPR: 9
     closedIssue: 2
     openIssue: 3
     commit: 5
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 2
     mergedPR: 13
-    openPR: 8
+    openPR: 10
     closedIssue: 13
     openIssue: 5
     commit: 32
 total:
   release: 14
   mergedPR: 218
-  openPR: 11
+  openPR: 13
   closedIssue: 1056
   openIssue: 11
   commit: 855
 ---
 path: /home/runner/.x-repo/github.com/rbenv/rbenv
-collectedAt: 2026-12-02T21:28:21Z
+collectedAt: 2026-12-04T02:42:08Z
 loc:
   Bash:
     code: 1267
