@@ -51,36 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 218 · **Open PRs**: 11 · **Closed issues**: 1056 · **Open issues**: 11 · **Commits**: 855
+- **Releases**: 14 · **Merged PRs**: 218 · **Open PRs**: 13 · **Closed issues**: 1056 · **Open issues**: 11 · **Commits**: 855
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 3 | 0 | 2 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 5 | 1 | 2 | 0 |
-| last180d | 2026-06-05 | 0 | 2 | 6 | 1 | 2 | 3 |
-| 360d | 2025-12-07 | 0 | 3 | 7 | 2 | 3 | 5 |
-| last720d | 2024-12-12 | 2 | 13 | 8 | 13 | 5 | 32 |
-
-## Distribution status
-
-Reported by **62** distros on [repology.org](https://repology.org/project/rbenv). **33** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.3.2` | ✅ latest |
-| Debian 14 | `1.3.2` | ✅ latest |
-| Debian 13 | `1.1.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.3.2` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.1.2` | ⚠️ outdated |
-| Arch | `1.3.2` | ✅ latest |
-| Homebrew | `1.3.2` | ✅ latest |
-| Fedora rawhide | `1.3.2` | ✅ latest |
-| Nix unstable | `1.3.2` | ✅ latest |
-| Void | `1.3.2` | ✅ latest |
-| openSUSE Tumbleweed | `1.3.2` | ✅ latest |
+| 30d | 2026-11-04 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 5 | 0 | 2 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 7 | 1 | 2 | 0 |
+| last180d | 2026-06-07 | 0 | 2 | 8 | 1 | 2 | 3 |
+| 360d | 2025-12-09 | 0 | 3 | 9 | 2 | 3 | 5 |
+| last720d | 2024-12-14 | 2 | 13 | 10 | 13 | 5 | 32 |
 
 ## Improve this data
 
@@ -91,4 +73,4 @@ Install metadata for rbenv lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:28:27Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:42:29Z._
