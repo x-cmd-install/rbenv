@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,758 · **Forks**: 1,420 · **Open issues**: 1,069 · **Contributors**: 118
+- **Stars**: 16,757 · **Forks**: 1,419 · **Open issues**: 1,069 · **Contributors**: 118
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 1 | 3 | 0 | 3 | 2 |
-| last60d | 2026-10-13 | 0 | 1 | 5 | 0 | 4 | 2 |
-| 90d | 2026-09-13 | 0 | 1 | 5 | 1 | 4 | 2 |
-| last180d | 2026-06-15 | 0 | 3 | 8 | 1 | 4 | 5 |
-| 360d | 2025-12-17 | 0 | 4 | 9 | 2 | 5 | 7 |
-| last720d | 2024-12-22 | 2 | 14 | 10 | 13 | 7 | 35 |
+| 30d | 2026-11-13 | 0 | 1 | 3 | 0 | 3 | 2 |
+| last60d | 2026-10-14 | 0 | 1 | 5 | 0 | 4 | 2 |
+| 90d | 2026-09-14 | 0 | 1 | 5 | 1 | 4 | 2 |
+| last180d | 2026-06-16 | 0 | 3 | 8 | 1 | 4 | 4 |
+| 360d | 2025-12-18 | 0 | 4 | 9 | 2 | 5 | 7 |
+| last720d | 2024-12-23 | 2 | 14 | 10 | 13 | 7 | 35 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rbenv lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:52:39Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:15:47Z._
