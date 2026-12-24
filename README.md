@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 219 · **Open PRs**: 14 · **Closed issues**: 1056 · **Open issues**: 14 · **Commits**: 858
+- **Releases**: 14 · **Merged PRs**: 219 · **Open PRs**: 18 · **Closed issues**: 1056 · **Open issues**: 14 · **Commits**: 858
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 1 | 3 | 0 | 4 | 2 |
-| last60d | 2026-10-24 | 0 | 1 | 6 | 0 | 4 | 2 |
-| 90d | 2026-09-24 | 0 | 1 | 6 | 0 | 5 | 2 |
-| last180d | 2026-06-26 | 0 | 2 | 9 | 1 | 5 | 4 |
-| 360d | 2025-12-28 | 0 | 4 | 10 | 2 | 6 | 6 |
-| last720d | 2025-01-02 | 2 | 14 | 11 | 12 | 8 | 35 |
+| 30d | 2026-11-24 | 0 | 1 | 7 | 0 | 4 | 2 |
+| last60d | 2026-10-25 | 0 | 1 | 10 | 0 | 4 | 2 |
+| 90d | 2026-09-25 | 0 | 1 | 10 | 0 | 5 | 2 |
+| last180d | 2026-06-27 | 0 | 2 | 13 | 1 | 5 | 4 |
+| 360d | 2025-12-29 | 0 | 4 | 14 | 2 | 6 | 6 |
+| last720d | 2025-01-03 | 2 | 14 | 15 | 12 | 8 | 35 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rbenv lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:08:58Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:06:39Z._
