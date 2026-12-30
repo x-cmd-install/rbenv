@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 1 | 7 | 0 | 5 | 0 |
-| last60d | 2026-10-30 | 0 | 1 | 9 | 0 | 5 | 2 |
-| 90d | 2026-09-30 | 0 | 1 | 10 | 0 | 6 | 2 |
-| last180d | 2026-07-02 | 0 | 2 | 13 | 1 | 6 | 4 |
-| 360d | 2026-01-03 | 0 | 4 | 14 | 2 | 7 | 6 |
-| last720d | 2025-01-08 | 1 | 12 | 15 | 11 | 9 | 31 |
+| 30d | 2026-11-30 | 0 | 1 | 7 | 0 | 4 | 0 |
+| last60d | 2026-10-31 | 0 | 1 | 9 | 0 | 5 | 2 |
+| 90d | 2026-10-01 | 0 | 1 | 10 | 0 | 6 | 2 |
+| last180d | 2026-07-03 | 0 | 2 | 13 | 1 | 6 | 4 |
+| 360d | 2026-01-04 | 0 | 4 | 14 | 2 | 7 | 6 |
+| last720d | 2025-01-09 | 0 | 12 | 15 | 11 | 9 | 28 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rbenv lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:10:27Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:06:47Z._
