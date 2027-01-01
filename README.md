@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,759 · **Forks**: 1,418 · **Open issues**: 1,071 · **Contributors**: 118
+- **Stars**: 16,758 · **Forks**: 1,418 · **Open issues**: 1,071 · **Contributors**: 118
 
 ## Totals (cumulative)
 
@@ -57,12 +57,30 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 1 | 7 | 0 | 4 | 0 |
-| last60d | 2026-11-01 | 0 | 1 | 9 | 0 | 5 | 2 |
-| 90d | 2026-10-02 | 0 | 1 | 10 | 0 | 6 | 2 |
-| last180d | 2026-07-04 | 0 | 2 | 13 | 1 | 6 | 4 |
-| 360d | 2026-01-05 | 0 | 4 | 14 | 2 | 7 | 6 |
-| last720d | 2025-01-10 | 0 | 12 | 15 | 11 | 9 | 28 |
+| 30d | 2026-12-02 | 0 | 1 | 7 | 0 | 4 | 0 |
+| last60d | 2026-11-02 | 0 | 1 | 8 | 0 | 5 | 2 |
+| 90d | 2026-10-03 | 0 | 1 | 10 | 0 | 6 | 2 |
+| last180d | 2026-07-05 | 0 | 2 | 13 | 1 | 6 | 4 |
+| 360d | 2026-01-06 | 0 | 4 | 14 | 2 | 7 | 6 |
+| last720d | 2025-01-11 | 0 | 12 | 15 | 11 | 9 | 28 |
+
+## Distribution status
+
+Reported by **64** distros on [repology.org](https://repology.org/project/rbenv). **34** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.3.2` | ✅ latest |
+| Debian 14 | `1.3.2` | ✅ latest |
+| Debian 13 | `1.1.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.3.2` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.1.2` | ⚠️ outdated |
+| Arch | `1.3.2` | ✅ latest |
+| Homebrew | `1.3.2` | ✅ latest |
+| Fedora rawhide | `1.3.2` | ✅ latest |
+| Nix unstable | `1.3.2` | ✅ latest |
+| Void | `1.3.2` | ✅ latest |
+| openSUSE Tumbleweed | `1.3.2` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +91,4 @@ Install metadata for rbenv lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:13:15Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:40:01Z._

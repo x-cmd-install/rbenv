@@ -47,7 +47,7 @@ x install rbenv
 
 ## 流行度
 
-- **Star**: 16,759 · **Fork**: 1,418 · **开放 issue**: 1,071 · **贡献者**: 118
+- **Star**: 16,758 · **Fork**: 1,418 · **开放 issue**: 1,071 · **贡献者**: 118
 
 ## 累计统计
 
@@ -57,12 +57,30 @@ x install rbenv
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 1 | 7 | 0 | 4 | 0 |
-| last60d | 2026-11-01 | 0 | 1 | 9 | 0 | 5 | 2 |
-| 90d | 2026-10-02 | 0 | 1 | 10 | 0 | 6 | 2 |
-| last180d | 2026-07-04 | 0 | 2 | 13 | 1 | 6 | 4 |
-| 360d | 2026-01-05 | 0 | 4 | 14 | 2 | 7 | 6 |
-| last720d | 2025-01-10 | 0 | 12 | 15 | 11 | 9 | 28 |
+| 30d | 2026-12-02 | 0 | 1 | 7 | 0 | 4 | 0 |
+| last60d | 2026-11-02 | 0 | 1 | 8 | 0 | 5 | 2 |
+| 90d | 2026-10-03 | 0 | 1 | 10 | 0 | 6 | 2 |
+| last180d | 2026-07-05 | 0 | 2 | 13 | 1 | 6 | 4 |
+| 360d | 2026-01-06 | 0 | 4 | 14 | 2 | 7 | 6 |
+| last720d | 2025-01-11 | 0 | 12 | 15 | 11 | 9 | 28 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/rbenv) 上共有 **64** 个发行版报告此项目。**34** 个 ✅ 已是最新上游版本，**25** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.3.2` | ✅ latest |
+| Debian 14 | `1.3.2` | ✅ latest |
+| Debian 13 | `1.1.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.3.2` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.1.2` | ⚠️ outdated |
+| Arch | `1.3.2` | ✅ latest |
+| Homebrew | `1.3.2` | ✅ latest |
+| Fedora rawhide | `1.3.2` | ✅ latest |
+| Nix unstable | `1.3.2` | ✅ latest |
+| Void | `1.3.2` | ✅ latest |
+| openSUSE Tumbleweed | `1.3.2` | ✅ latest |
 
 ## 改进这些数据
 
@@ -73,4 +91,4 @@ rbenv 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:13:16Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:40:01Z._
